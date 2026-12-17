@@ -1,0 +1,25 @@
+unitid,schools_listed,programmes,place_listed,n_rows,ipeds_name,city,state,lat,lon,correction
+164580,"",Bachelor+Master,Boston (MA),1,Babson College,Wellesley,MA,42.297017,-71.264057,listed Boston (MA); is Wellesley MA
+164739,"",Bachelor+Master,Waltham (MA),1,Bentley University,Waltham,MA,42.385995,-71.222839,""
+112251,Drucker Graduate School,Master,Claremont (CA),1,Claremont Graduate University,Claremont,CA,34.103585,-117.713703,""
+190150,Graduate School of Business,Master,New York (NY),1,Columbia University in the City of New York,New York,NY,40.808286,-73.961885,""
+190415,Johnson Graduate School of Business; Charles H. Dyson School of Applied Economics and Management,Master+CEMS,Ithaca (NY),2,Cornell University,Ithaca,NY,42.4472,-76.483084,""
+182670,Tuck School of Business at Dartmouth,Master,Dartmouth (NH),1,Dartmouth College,Hanover,NH,43.704115,-72.289949,listed Dartmouth (NH); is Hanover NH
+139658,Goizueta Business School; Law School,Bachelor+Master,Atlanta (GA),2,Emory University,Atlanta,GA,33.790183,-84.325512,spelling Gozuieta -> Goizueta
+131469,School of Business,Master,New York (NY),1,George Washington University,Washington,DC,38.89923,-77.048363,listed New York (NY); is Washington DC
+151351,Kelley School of Business,Master,Bloomington (IN),1,Indiana University-Bloomington,Bloomington,IN,39.16609,-86.526559,""
+193900,Stern School of Business,Master,New York (NY),1,New York University,New York,NY,40.729452,-73.997264,""
+147767,Kellogg Graduate School of Management,Master,Evanston (IL),1,Northwestern University,Evanston,IL,42.050356,-87.679858,""
+121150,Graziadio School of Business,Master,Malibu (CA),1,Pepperdine University,Malibu,CA,34.037786,-118.707077,spelling Graziado -> Graziadio
+122931,Law School,Bachelor+Master,Santa Clara (CA),1,Santa Clara University,Santa Clara,CA,37.348362,-121.93784,""
+228778,McCombs School of Business; Law School,Bachelor+Master,Austin (TX),2,The University of Texas at Austin,Austin,TX,30.282825,-97.738273,""
+168148,The Fletcher School,DDP,Medford (MA),1,Tufts University,Medford,MA,42.40855,-71.118293,""
+110662,"",Master,Los Angeles (CA),1,University of California-Los Angeles,Los Angeles,CA,34.07178,-118.442179,""
+144050,Booth School of Business,Master,Chicago (IL),1,University of Chicago,Chicago,IL,41.787994,-87.599539,""
+170976,Ross School of Business,Bachelor+Master,Ann Arbor (MI),1,University of Michigan-Ann Arbor,Ann Arbor,MI,42.278374,-83.73481,""
+174066,Carlson School of Management,Bachelor+Master,Minneapolis (MN),1,University of Minnesota-Twin Cities,Minneapolis,MN,44.972851,-93.235464,""
+199120,Kenan Flagler Business School,Master,Chapel Hill (NC),1,University of North Carolina at Chapel Hill,Chapel Hill,NC,35.911769,-79.050969,""
+218663,Darla Moore School of Business,Bachelor,Columbia (SC),1,University of South Carolina-Columbia,Columbia,SC,33.996788,-81.026935,""
+123961,Marshall School of Business Administration,Bachelor+Master,Los Angeles (CA),1,University of Southern California,Los Angeles,CA,34.021281,-118.284169,""
+234076,Darden School of Business; McIntire School of Commerce,Master+Bachelor,Charlottesville (VI),2,University of Virginia-Main Campus,Charlottesville,VA,38.035665,-78.503428,listed state VI; is VA
+236939,Carson College of Business,Bachelor,Pullman (WA),1,Washington State University,Pullman,WA,46.730448,-117.158168,""

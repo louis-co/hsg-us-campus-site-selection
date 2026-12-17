@@ -1,0 +1,25 @@
+file,source,retrieved,note
+data/raw/census/list1_2023.xlsx,https://www2.census.gov/programs-surveys/metro-micro/geographies/reference-files/2023/delineation-files/list1_2023.xlsx,2026-11-26,CBSA delineation July 2023
+data/raw/census/cbsa-est2025-alldata.csv,https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/metro/totals/cbsa-est2025-alldata.csv,2026-11-26,Vintage 2025 metro/micro population totals
+data/raw/census/co-est2025-alldata.csv,https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/counties/totals/co-est2025-alldata.csv,2026-11-26,Vintage 2025 county population totals
+data/raw/census/CenPop2020_Mean_CO.txt,https://www2.census.gov/geo/docs/reference/cenpop2020/county/CenPop2020_Mean_CO.txt,2026-11-26,2020 county mean centers of population
+data/maps/cb_2023_us_cbsa_5m.shp,https://www2.census.gov/geo/tiger/GENZ2023/shp/cb_2023_us_cbsa_5m.zip,2026-11-26,Cartographic boundary 2023 1:5m cbsa
+data/maps/cb_2023_us_state_5m.shp,https://www2.census.gov/geo/tiger/GENZ2023/shp/cb_2023_us_state_5m.zip,2026-11-26,Cartographic boundary 2023 1:5m state
+data/raw/faa/arp-cy2025-commercial-service-enplanements.xlsx,https://www.faa.gov/airports/planning_capacity/passenger_allcargo_stats/passenger/arp-cy2025-commercial-service-enplanements.xlsx,2026-11-26,"FAA enplanements CY2025 FINAL (page updated 9/24/2026), all commercial service airports by rank"
+data/raw/faa/26_Nov_2026_APT_CSV.zip,https://nfdc.faa.gov/webContent/28DaySub/extra/26_Nov_2026_APT_CSV.zip,2026-11-26,"FAA NASR 28-day subscription effective 2026-11-26, APT CSV (contains APT_BASE.csv)"
+data/raw/ipeds/HD2024.zip,https://nces.ed.gov/ipeds/datacenter/data/HD2024.zip,2026-11-26,IPEDS complete data file HD2024
+data/raw/ipeds/C2022_A.zip,https://nces.ed.gov/ipeds/datacenter/data/C2022_A.zip,2026-11-26,IPEDS complete data file C2022_A
+data/raw/ipeds/C2023_A.zip,https://nces.ed.gov/ipeds/datacenter/data/C2023_A.zip,2026-11-26,IPEDS complete data file C2023_A
+data/raw/ipeds/C2024_A.zip,https://nces.ed.gov/ipeds/datacenter/data/C2024_A.zip,2026-11-26,IPEDS complete data file C2024_A
+data/raw/bea/CAGDP1.zip,https://apps.bea.gov/regional/zip/CAGDP1.zip,2026-11-26,BEA CAGDP1 county GDP summary
+data/raw/bls/qcew_2025_10.csv,https://data.bls.gov/cew/data/api/2025/a/industry/10.csv,2026-11-26,"BLS QCEW 2025 annual averages, industry 10 (10=total all industries, 52=finance & insurance, 54=professional/scientific/technical)"
+data/raw/bls/qcew_2025_52.csv,https://data.bls.gov/cew/data/api/2025/a/industry/52.csv,2026-11-26,"BLS QCEW 2025 annual averages, industry 52 (10=total all industries, 52=finance & insurance, 54=professional/scientific/technical)"
+data/raw/bls/qcew_2025_54.csv,https://data.bls.gov/cew/data/api/2025/a/industry/54.csv,2026-11-26,"BLS QCEW 2025 annual averages, industry 54 (10=total all industries, 52=finance & insurance, 54=professional/scientific/technical)"
+data/raw/bls/qcew_2024_10.csv,https://data.bls.gov/cew/data/api/2024/a/industry/10.csv,2026-11-26,"BLS QCEW 2024 annual averages, industry 10 (10=total all industries, 52=finance & insurance, 54=professional/scientific/technical)"
+data/raw/bls/qcew_2024_52.csv,https://data.bls.gov/cew/data/api/2024/a/industry/52.csv,2026-11-26,"BLS QCEW 2024 annual averages, industry 52 (10=total all industries, 52=finance & insurance, 54=professional/scientific/technical)"
+data/raw/bls/qcew_2024_54.csv,https://data.bls.gov/cew/data/api/2024/a/industry/54.csv,2026-11-26,"BLS QCEW 2024 annual averages, industry 54 (10=total all industries, 52=finance & insurance, 54=professional/scientific/technical)"
+data/raw/statsamerica/Innovation-Intelligence.zip,https://www.statsamerica.org/downloads/Innovation-Intelligence.zip,2026-11-26,"StatsAmerica/IBRC Innovation Intelligence (II3) '2023 Release' (files dated 2024-01-30/31): index values and measures for metros (OMB April 2018 delineation, 378 metros), EDDs, states and counties"
+data/raw/hsg/hsg_partners_geocoded.csv,https://www.unisg.ch/de/universitaet/ueber-uns/netzwerke/partneruniversitaeten/,2026-11-26,"The 24 US partner universities on HSG's public partner list, with the coordinates of each campus from the IPEDS directory (HD2024)"
+data/raw/aacsb/aacsb_us_schools_by_city.txt,https://www.aacsb.edu/accredited,2026-12-05,"AACSB list of accredited business schools, all 110 result pages read in a browser; 557 US entries noted by state and city"
+data/raw/aacsb/aacsb_city_fixes.csv,own table,2026-12-05,"14 AACSB cities that the IPEDS directory does not list, placed in an MSA (or in none) by hand"
+data/Weights_Calculation_AHP_final.xlsx,own workbook,2026-12-05,The team's three pairwise comparison matrices (AHP)

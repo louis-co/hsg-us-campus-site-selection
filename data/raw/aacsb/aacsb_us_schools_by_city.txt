@@ -1,0 +1,55 @@
+# AACSB-accredited schools (Business accreditation) in the United States, counted by the city AACSB lists for each school.
+# Source: https://www.aacsb.edu/accredited (all 110 result pages read on 2026-12-05; 557 US/PR entries; "Texas Christian University" had no city and is counted in Fort Worth, its campus).
+# Format: state: city[*count]; ...
+AK: Anchorage; Fairbanks
+AL: Huntsville*2; Auburn; Montgomery; Jacksonville; Birmingham*2; Tuscaloosa; Troy; Tuskegee; Montevallo; Florence; Mobile
+AR: Jonesboro; Russellville; Arkadelphia*2; Magnolia; Fayetteville; Fort Smith; Little Rock; Conway
+AZ: Tempe; Tucson; Flagstaff; Phoenix
+CA: San Luis Obispo; Pomona; Bakersfield; Chico; Carson; Hayward; Fresno; Fullerton; Long Beach; Los Angeles*4; Northridge; Sacramento; San Bernardino; San Marcos; Turlock; Orange; Claremont; San Rafael; Atherton; Malibu*2; Moraga; San Diego*2; San Francisco*2; San Jose; Santa Clara; Rohnert Park; Stanford; Berkeley; Davis; Irvine; Riverside; La Jolla; Stockton; Burbank
+CO: Grand Junction; Fort Collins; Pueblo; Durango; Denver*3; USAF Academy; Boulder; Colorado Springs; Greeley
+CT: New Britain; Fairfield*2; Hamden; New Haven*2; New London; Storrs; West Hartford; West Haven; Danbury
+DC: Washington*6
+DE: Dover; Newark
+FL: Miami Shores; Boca Raton; Fort Myers; Miami; Lakeland; Tallahassee; Jacksonville*2; Fort Lauderdale; West Palm Beach; Winter Park*2; Deland; Tampa*2; Orlando; Gainesville; Coral Gables; Pensacola
+GA: Augusta; Mount Berry; Atlanta*5; Morrow; Columbus; Dalton; Milledgeville; Lawrenceville; Statesboro; Americus; Kennesaw; Macon; Savannah; Athens; Dahlonega; Carrollton; Valdosta
+HI: Hilo; Honolulu
+IA: Des Moines; Ames; Iowa City; Cedar Falls
+ID: Boise; Pocatello; Moscow
+IL: Peoria; Chicago*7; River Forest; Charleston; University Park; Normal; Naperville; DeKalb; Evanston; Carbondale; Edwardsville; Springfield; Champaign; Macomb
+IN: Muncie; Indianapolis; Terre Haute; Bloomington; Richmond; Kokomo; Gary; South Bend; New Albany; West Lafayette; Fort Wayne; Hammond; Evansville*2; Notre Dame; Valparaiso
+KS: Emporia; Manhattan; Pittsburg; Lawrence; Topeka; Wichita
+KY: Louisville*2; Richmond; Morehead; Murray; Newport; Lexington; Bowling Green
+LA: Grambling; Baton Rouge*2; New Orleans*4; Shreveport; Ruston; Lake Charles; Thibodaux; Natchitoches; Hammond; Lafayette; Monroe
+MA: Wellesley Hills; Waltham*2; Chestnut Hill; Boston*5; Worcester*2; Cambridge*2; Dudley; Salem; Easton; Amherst; North Dartmouth; Lowell; Springfield
+MD: Baltimore*4; Frostburg; Salisbury; Towson; College Park; Princess Anne
+ME: Orono; Portland
+MI: Mount Pleasant; Ypsilanti; Grand Rapids; Southfield; East Lansing; Houghton; Marquette; Rochester; University Center; Ann Arbor; Dearborn; Flint; Detroit*2; Kalamazoo
+MN: Moorhead; Mankato; Saint Cloud; Minneapolis*2; Duluth; Winona
+MO: Springfield*2; Joplin; Rolla; St. Joseph; Kansas City*2; St. Louis*3; Cape Girardeau; Kirksville; Warrensburg; Columbia
+MS: Jackson*2; Clinton; Mississippi State; Oxford; Hattiesburg
+MT: Bozeman; Billings; Missoula
+NC: Boone; Durham*2; Greenville; Elizabeth City; Elon; Fayetteville; Greensboro*2; Raleigh; Charlotte*2; Winston Salem; Chapel Hill; Pembroke; Wilmington; Cullowhee
+ND: Fargo; Grand Forks
+NE: Omaha*2; Lincoln; Kearney
+NH: Hanover; Durham
+NJ: Teaneck; Union; West Long Branch; Montclair; Newark*2; Mahwah; Lawrenceville; Glassboro; Camden; South Orange; Hoboken; Galloway; Ewing; Wayne
+NM: Las Cruces; Albuquerque
+NV: Las Vegas; Reno
+NY: Garden City; Alfred; New York*5; Binghamton; Brooklyn; Buffalo*2; Potsdam; Staten Island; Ithaca*2; Bronx; Hempstead; New Rochelle; Syracuse*2; Brookville; Riverdale; Poughkeepsie; Old Westbury*2; Niagara University; Troy; Rochester*3; Loudonville; St. Bonaventure; Jamaica; Farmingdale; Fredonia; Geneseo; New Paltz; Oneonta; Oswego; Plattsburgh; Brockport; Stony Brook; Utica; Albany
+OH: Ashland; Bowling Green; Cleveland*2; Oxford; University Heights; Kent; Ada; Athens; Columbus; Akron; Cincinnati*2; Dayton*2; Toledo; Youngstown
+OK: Oklahoma City; Stillwater; Durant; Tulsa; Edmond; Norman
+OR: Corvallis; Portland*2; Eugene; Salem
+PA: Lewisburg; Pittsburgh*3; Philadelphia*5; Indiana; Wilkes-Barre; Kutztown; Bethlehem; Moon Township; Shippensburg; Slippery Rock; Selinsgrove; University Park; Erie; Middletown; Malvern; Scranton; Villanova; West Chester; Chester; Wilkes Barre
+PR: Turabo; San Juan
+RI: Smithfield; Providence; Bristol; Kingston
+SC: Clemson; Conway; Charleston*2; Florence; Greenwood; Orangeburg; Columbia; Aiken; Spartanburg; Rock Hill
+SD: Spearfish; Brookings; Vermillion
+TN: Clarksville; Nashville*4; Johnson City; Murfreesboro; Cookeville; Memphis; Jackson; Chattanooga; Knoxville; Martin
+TX: Abilene; San Angelo; Waco; Commerce; Beaumont; Wichita Falls; Prairie View; Houston*6; Huntsville; Dallas; Austin*2; San Antonio*4; Nacogdoches; Stephenville; Laredo; College Station; Killeen; Corpus Christi; Kingsville; Texarkana; Victoria; San Marcos; Lubbock; Fort Worth*2; Denton*2; Arlington; Richardson; El Paso; Tyler; Odessa; Edinburg; Irving; Canyon
+UT: Provo; Cedar City; Salt Lake City; Logan; Orem; Ogden
+VA: Newport News; Fairfax; Harrisonburg; Farmville; Norfolk*2; Radford; Winchester; Fredericksburg; Richmond*2; Charlottesville*2; Lexington*2; Blacksburg; Virginia State University; Williamsburg
+VT: Burlington
+WA: Ellensburg; Cheney; Spokane*2; Tacoma*2; Seattle*3; Bothell; Pullman; Bellingham
+WI: Milwaukee*2; Eau Claire; La Crosse; Madison; Oshkosh; Kenosha; River Falls; Stevens Point; Whitewater
+WV: Huntington; Morgantown
+WY: Laramie
