@@ -34,19 +34,6 @@ The [AHP workbook](data/Weights_Calculation_AHP_final.xlsx) compares seven facto
 | F6 Academic ecosystem | 18.88% | 27.24% | 15.20% | **21.01%** |
 | F7 Economic potential | 13.80% | 7.11% | 12.44% | **11.31%** |
 
-<details>
-<summary><strong>View all three pairwise comparison tables</strong></summary>
-
-Each preview pairs the comparisons in `C3:I9` with the weights in `J14:J20`. Read across a row to compare it with each column. For example, in Weighting 1, the 4 in row F2, column F3 means the corporate ecosystem was rated four times as important as partner universities.
-
-![Weighting 1 – US Student. Corporate ecosystem has the highest weight at 30.78%.](output/figures/ahp_matrix_1.png)
-
-![Weighting 2 – US Student. Academic ecosystem has the highest weight at 27.24%.](output/figures/ahp_matrix_2.png)
-
-![Weighting 3 – PHD. Corporate ecosystem has the highest weight at 29.63%.](output/figures/ahp_matrix_3.png)
-
-</details>
-
 ### Try a different set of priorities
 
 How would the ranking change if HSG put more emphasis on nearby partner universities?
@@ -103,7 +90,7 @@ flowchart TD
 | F6 Academic ecosystem | AACSB-accredited business schools in the MSA (AACSB, December 2026) |
 | F7 Economic potential | GDP 2024 (BEA), logged |
 | Normalization | z-scores over the 56 eligible MSAs |
-| Weights | [AHP weights and pairwise comparison tables](#ahp-weights) |
+| Weights | [AHP weights](#ahp-weights) |
 | Score | weighted sum of the seven z-scores |
 | Sensitivity | one weight at a time (−20 % to +20 %, 287 runs); 10,000 random weight sets around the AHP weights; 10,000 free random weight sets (seed 2026) |
 
